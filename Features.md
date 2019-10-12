@@ -1,6 +1,5 @@
 # Manage Customers
 
-You can:
 * Add Customers.
 * Update Customers.
 * Delete Customers.
